@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handstand in London | Learn Handstands in South London</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2b7a78;
+            --primary-light: #3a9e96;
+            --primary-dark: #1f5653;
+            --accent: #ff6b4a;
+            --accent-light: #ff8b6a;
+            --dark: #1a1a1a;
+            --light-gray: #f8f8f8;
+            --medium-gray: #e8e8e8;
+            --text-dark: #2c2c2c;
+            --text-light: #666;
+            --success: #27ae60;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: #fff;
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--medium-gray);
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .cta-nav {
+            background: var(--primary);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+
+        .cta-nav:hover {
+            background: var(--primary-dark);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 120px 2rem 80px;
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .hero-trust {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-top: 1.5rem;
+        }
+
+        /* BENEFITS SECTION */
+        .benefits {
+            background: var(--light-gray);
+            padding: 60px 2rem;
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--text-dark);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+
+        .benefit-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* SERVICES SECTION */
+        .services {
+            padding: 80px 2rem;
+        }
+
+        .services-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+        }
+
+        .services-intro p {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            border: 2px solid var(--medium-gray);
+            border-radius: 12px;
+            padding: 2.5rem;
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(43, 122, 120, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .service-badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.7rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .service-description {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        .service-features {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-features li {
+            padding: 0.6rem 0;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--medium-gray);
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .service-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .service-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1.5rem;
+        }
+
+        .service-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .service-price-label {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            display: block;
+            font-weight: 400;
+        }
+
+        .btn-small {
+            padding: 0.7rem 1.3rem;
+            font-size: 0.9rem;
+        }
+
+        /* SCHEDULE SECTION */
+        .schedule {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+            padding: 80px 2rem;
+        }
+
+        .schedule .section-title {
+            color: white;
+            margin-bottom: 2rem;
+        }
+
+        .schedule-intro {
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .schedule-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .schedule-card {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 2rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .schedule-card h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .schedule-time {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .schedule-day {
+            opacity: 0.85;
+            font-size: 0.95rem;
+        }
+
+        .schedule-card p {
+            margin: 1rem 0;
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .schedule-cta {
+            margin-top: 1.5rem;
+        }
+
+        /* TESTIMONIALS */
+        .testimonials {
+            padding: 80px 2rem;
+            background: var(--light-gray);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .stars {
+            color: #ffc107;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-text {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .testimonial-role {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        /* TEAM SECTION */
+        .team {
+            padding: 80px 2rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .team-member {
+            text-align: center;
+        }
+
+        .team-avatar {
+            width: 200px;
+            height: 200px;
+            background: var(--primary);
+            border-radius: 12px;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .team-member h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.3rem;
+            color: var(--text-dark);
+        }
+
+        .team-member .role {
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .team-member p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* FAQ SECTION */
+        .faq {
+            background: var(--light-gray);
+            padding: 80px 2rem;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            border: 2px solid var(--medium-gray);
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--text-dark);
+            user-select: none;
+            transition: background 0.3s;
+        }
+
+        .faq-question:hover {
+            background: var(--light-gray);
+        }
+
+        .faq-toggle {
+            font-size: 1.5rem;
+            color: var(--primary);
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            max-height: 500px;
+        }
+
+        /* CTA SECTION */
+        .final-cta {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 80px 2rem;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .final-cta p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-light);
+        }
+
+        .footer-social {
+            margin-bottom: 1rem;
+        }
+
+        .footer-social a {
+            color: white;
+            margin: 0 0.8rem;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .footer-social a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444;
+            padding-top: 1.5rem;
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .nav-links {
+                gap: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">🤸 Handstand in London</a>
+            <ul class="nav-links">
+                <li><a href="#benefits">Why Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#team">Instructors</a></li>
+                <li><a href="https://www.instagram.com" class="cta-nav">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Learn Handstands Your Way</h1>
+            <p class="hero-subtitle">Get comfortable, confident, and creative upside down in South London</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="document.getElementById('services').scrollIntoView();">Book Your First Class</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('schedule').scrollIntoView();">See Schedule</button>
+            </div>
+            <p class="hero-trust">🌟 Founded by a physiotherapist. Trusted by London's movement community. Spaces filling fast.</p>
+        </div>
+    </section>
+
+    <!-- IMAGE SLIDESHOW GALLERY -->
+    <section style="padding: 60px 2rem; background: white;">
+        <div class="section-container">
+            <div style="position: relative; max-width: 1000px; margin: 0 auto;">
+                <!-- Slideshow Container -->
+                <div style="position: relative; width: 100%; max-width: 900px; margin: 0 auto; background: #f0f0f0; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.15);">
+                    <!-- Slides -->
+                    <img class="slide" src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/02861746-e1c9-4704-9dc7-83e9ee1673b3" alt="Community Class" style="width: 100%; height: 500px; object-fit: cover; display: block;">
+                    <img class="slide" src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/f24c3edf-3d23-41d2-a3f9-02a50f88fb42" alt="Solo Handstand" style="width: 100%; height: 500px; object-fit: cover; display: none;">
+                    <img class="slide" src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/9fd3e25d-08a7-4b9b-ae47-0c8ee6ebc118" alt="Studio Class" style="width: 100%; height: 500px; object-fit: cover; display: none;">
+                    <img class="slide" src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/18875e5e-a413-486c-9c5b-a639bac04bb6" alt="Coach Support" style="width: 100%; height: 500px; object-fit: cover; display: none;">
+
+                    <!-- Prev/Next Buttons -->
+                    <a class="slideshow-nav prev" onclick="changeSlide(-1)" style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%); cursor: pointer; font-size: 30px; color: white; background: rgba(0,0,0,0.5); padding: 10px 15px; border-radius: 4px; user-select: none; transition: background 0.3s;">&#10094;</a>
+                    <a class="slideshow-nav next" onclick="changeSlide(1)" style="position: absolute; right: 20px; top: 50%; transform: translateY(-50%); cursor: pointer; font-size: 30px; color: white; background: rgba(0,0,0,0.5); padding: 10px 15px; border-radius: 4px; user-select: none; transition: background 0.3s;">&#10095;</a>
+
+                    <!-- Dots -->
+                    <div style="text-align: center; padding: 20px; background: rgba(0,0,0,0.05);">
+                        <span class="dot" onclick="currentSlide(0)" style="height: 12px; width: 12px; margin: 0 6px; background-color: var(--primary); border-radius: 50%; display: inline-block; cursor: pointer; transition: background-color 0.3s;"></span>
+                        <span class="dot" onclick="currentSlide(1)" style="height: 12px; width: 12px; margin: 0 6px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer; transition: background-color 0.3s;"></span>
+                        <span class="dot" onclick="currentSlide(2)" style="height: 12px; width: 12px; margin: 0 6px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer; transition: background-color 0.3s;"></span>
+                        <span class="dot" onclick="currentSlide(3)" style="height: 12px; width: 12px; margin: 0 6px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer; transition: background-color 0.3s;"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="section-container">
+            <h2 class="section-title">Our Programs</h2>
+            <div class="services-intro">
+                <p>Four ways to build your handstand practice—choose what fits your goals and schedule.</p>
+            </div>
+
+            <div class="service-grid">
+                <!-- BEGINNER CLASS -->
+                <div class="service-card">
+                    <span class="service-badge">SATURDAY CLASSES</span>
+                    <h3>Handstand Classes</h3>
+                    <p class="service-description">For all levels, from complete beginners to advanced. Progressive, anatomy-informed training.</p>
+                    <ul class="service-features">
+                        <li>All levels welcome</li>
+                        <li>6:30–8:00 pm Saturday</li>
+                        <li>Small group (max 12)</li>
+                        <li>Safe progressions guaranteed</li>
+                        <li>Build real strength &amp; confidence</li>
+                    </ul>
+                    <div class="service-footer">
+                        <div>
+                            <span class="service-price-label">Options</span>
+                            <div class="service-price" style="font-size: 1.1rem;">£20/class</div>
+                            <div style="font-size: 0.75rem; color: var(--text-light); margin-top: 0.3rem;">or £80 for 5 classes (20% off)</div>
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="alert('Redirecting to booking...');">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- JAM -->
+                <div class="service-card">
+                    <span class="service-badge">OPEN PRACTICE</span>
+                    <h3>Handstand Jam</h3>
+                    <p class="service-description">Self-directed practice time with expert coaching support and community energy.</p>
+                    <ul class="service-features">
+                        <li>Coach-supported practice</li>
+                        <li>Try new variations</li>
+                        <li>Build handstand friendships</li>
+                        <li>Play &amp; experiment</li>
+                        <li>Any level welcome</li>
+                    </ul>
+                    <div class="service-footer">
+                        <div>
+                            <span class="service-price-label">Per Session</span>
+                            <div class="service-price">£8</div>
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="alert('Redirecting to booking...');">Join Now</button>
+                    </div>
+                </div>
+
+                <!-- WORKSHOPS -->
+                <div class="service-card">
+                    <span class="service-badge">INTENSIVE</span>
+                    <h3>Handstand Workshops</h3>
+                    <p class="service-description">Deep-dive intensive training. Multi-week progressions covering fundamentals to advanced press work.</p>
+                    <ul class="service-features">
+                        <li>Saturday 28 Feb: 1–3 pm</li>
+                        <li>Small cohorts (perfect practice)</li>
+                        <li>Detailed progression plans</li>
+                        <li>First workshop launching 2025</li>
+                        <li>Early bird spots available</li>
+                    </ul>
+                    <div class="service-footer">
+                        <div>
+                            <span class="service-price-label">First Workshop</span>
+                            <div class="service-price">£45</div>
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="alert('Redirecting to booking...');">Reserve Spot</button>
+                    </div>
+                </div>
+
+                <!-- 1-2-1 -->
+                <div class="service-card">
+                    <span class="service-badge">PRIVATE</span>
+                    <h3>1-on-1 Coaching</h3>
+                    <p class="service-description">Personalized sessions tailored to your body, goals, and schedule. Fast-track your progress.</p>
+                    <ul class="service-features">
+                        <li>Completely tailored plan</li>
+                        <li>Injury-informed coaching</li>
+                        <li>Flexible scheduling</li>
+                        <li>Accelerated progress</li>
+                        <li>Perfect for returning from injury</li>
+                    </ul>
+                    <div class="service-footer">
+                        <div>
+                            <span class="service-price-label">Per Session</span>
+                            <div class="service-price">£60</div>
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="alert('Redirecting to booking...');">Get Started</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section class="schedule" id="schedule">
+        <div class="section-container">
+            <h2 class="section-title">Weekly Schedule</h2>
+            <p class="schedule-intro">Everything runs in our bright, spacious studio near Elephant &amp; Castle. All classes include warm-up, technique work, and cool-down.</p>
+            
+            <div class="schedule-grid">
+                <div class="schedule-card">
+                    <h4>Handstand Classes</h4>
+                    <div class="schedule-time">📅 Saturday 6:30–8:00 pm</div>
+                    <p>All levels | 12 spaces | Equipment provided</p>
+                    <div style="margin: 1rem 0; font-weight: 600;">£20 per class | £80 for 5-class pass</div>
+                    <button class="btn btn-secondary btn-small schedule-cta" onclick="alert('Redirecting to booking...');">Book Now</button>
+                </div>
+
+                <div class="schedule-card">
+                    <h4>Handstand Jam</h4>
+                    <div class="schedule-time">📅 Saturday 8:00–9:00 pm</div>
+                    <p>Open practice | Coaching support | Community vibes</p>
+                    <div style="margin: 1rem 0; font-weight: 600;">£8 per session</div>
+                    <button class="btn btn-secondary btn-small schedule-cta" onclick="alert('Redirecting to booking...');">Join</button>
+                </div>
+
+                <div class="schedule-card">
+                    <h4>First Workshop</h4>
+                    <div class="schedule-time">📅 Saturday 28 Feb 1:00–3:00 pm</div>
+                    <p>Intensive training | Limited spots | All levels</p>
+                    <div style="margin: 1rem 0; font-weight: 600;">£45 per person</div>
+                    <button class="btn btn-secondary btn-small schedule-cta" onclick="alert('Redirecting to booking...');">Reserve Spot</button>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 2rem; font-size: 1.05rem;">
+                <strong>More workshops launching soon!</strong> Spring intensive programme launching March 2025. Early interest list now open.
+            </p>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-container">
+            <h2 class="section-title">What Our Students Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">&quot;I came in terrified of going upside down. After just a few Saturdays, I can kick up and hold it. Elliott's teaching made me understand exactly what my body needed. No more fear.&quot;</p>
+                    <div class="testimonial-author">Sarah M.</div>
+                    <div class="testimonial-role">Class regular, 6 months</div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">&quot;Saturday classes transformed my movement. The group feels genuinely supportive. I've made real friends here, and we keep each other accountable. Worth every penny.&quot;</p>
+                    <div class="testimonial-author">James P.</div>
+                    <div class="testimonial-role">Regular class attendee</div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">&quot;With shoulder issues, I was nervous. Elliott and Beth adapted everything. Learning from physiotherapists who genuinely understand bodies makes all the difference. Best investment in movement.&quot;</p>
+                    <div class="testimonial-author">Maya R.</div>
+                    <div class="testimonial-role">Class regular, returned from injury</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team" id="team">
+        <div class="section-container">
+            <h2 class="section-title">Meet Your Instructors</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #2b7a78 0%, #3a9e96 100%);">ES</div>
+                    <h3>Elliott Staley</h3>
+                    <div class="role">Founder &amp; Lead Coach</div>
+                    <p>7+ years handstand practice | 2+ years coaching | Physiotherapist | Yoga Teacher. Lectures anatomy for circus arts degrees. Elliott brings structure, anatomy knowledge, and a methodical approach to learning upside down safely.</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #ff6b4a 0%, #ff8b6a 100%);">BS</div>
+                    <h3>Beth Shum</h3>
+                    <div class="role">Coach &amp; Physiotherapist</div>
+                    <p>Chartered Physiotherapist | Aerial Yoga Teacher | Level 3 Cheer Coach. Injury-aware coaching with playful exploration. Beth merges anatomical insight with fun, helping you understand exactly what your body needs.</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #2b7a78 0%, #1f5653 100%);">JA</div>
+                    <h3>Joss Attenborough</h3>
+                    <div class="role">Coach</div>
+                    <p>3+ years handstand practice | London acro community leader | Handstand festival experience. Joss brings playful energy, clear cues, and infectious community spirit. Perfect for both beginners and advancing practitioners.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="faq-container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+            <div class="faq-item active">
+                <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                    <span>Do I need any experience to start?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Absolutely not. Our Beginner class is designed specifically for people with zero handstand experience. You'll start with foundational strength and fear management, and progress at your own pace. We've had students go from terrified to free-standing in 3-6 months.
+                </div>
+            </div>
+
+            <div class="faq-item active">
+                <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                    <span>What if I have shoulder or wrist injuries?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Tell us when you book. Our instructors—especially Elliott and Beth—are trained in injury management. We'll modify progressions, build around your limitations, and help you return safely if you're rehabilitating. We're physio-informed, not just handstand-obsessed.
+                </div>
+            </div>
+
+            <div class="faq-item active">
+                <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                    <span>Can I do both a class AND the Jam?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes! Many students do. The Jam is self-directed practice with coach support, so it complements technique classes perfectly. Classes teach you what to do; the Jam gives you time to practice and experiment.
+                </div>
+            </div>
+
+            <div class="faq-item active">
+                <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                    <span>How are 1-on-1s different from classes?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    1-on-1s are completely tailored to your body, goals, and constraints. You get 100% attention, custom progressions, and faster feedback. Great if you have specific injuries, want to fast-track progress, or prefer a quieter learning environment.
+                </div>
+            </div>
+
+            <div class="faq-item active">
+                <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                    <span>When's the first workshop?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Saturday 28th February 1–3 pm. This is our inaugural handstand workshop—an intensive 2-hour deep dive. Limited spots (10 people max) for focused practice. £45. Perfect if you want something deeper than weekly classes but want to test the waters before committing to longer workshops.
+                </div>
+            </div>
+
+            <div class="faq-item active">
+                <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                    <span>What's your cancellation policy?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Classes: cancel up to 24 hours for a credit toward another class. Workshops: cancellations welcome up to 1 week before for a full refund. We're flexible—life happens. If you need to skip a Saturday, just let us know.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits" id="benefits">
+        <div class="section-container">
+            <h2 class="section-title">Why Handstand in London?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏥</div>
+                    <h3>Led by a Physiotherapist</h3>
+                    <p>Elliott lectures anatomy for circus arts degrees. Your coaches understand injury management, safe progressions, and exactly how to modify for your body. No guessing.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Measurable Progression</h3>
+                    <p>Most students go from wall-dependent to 20+ second free-standing holds within 8-12 weeks. You'll track real progress. You'll feel it. You'll see it.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>Small Groups = Real Attention</h3>
+                    <p>Classes capped at 12. You'll get personalized cues, spotting when needed, and actual feedback. Not a crowded studio where you're one of 30.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💯</div>
+                    <h3>All Levels in One Class</h3>
+                    <p>Beginners, returners, intermediate—everyone trains together. You progress at your own pace. No shame, no segregation, no feeling left behind.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎓</div>
+                    <h3>Learn WHY You're Doing This</h3>
+                    <p>Understand the biomechanics. Know which muscle groups you're building. Learn fear management techniques. You're not just repeating movements—you're learning a skill.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏢</div>
+                    <h3>Proper Studio, Proper Equipment</h3>
+                    <p>Spacious, bright studio near Elephant &amp; Castle. Wall space for everyone. Mats. Blocks. Spotting belts. Everything you need to train safely and progress.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+        <div class="section-container">
+            <h2>Ready to Get Upside Down?</h2>
+            <p>Your first step awaits. Join us for a class, a jam session, or a personalized session.</p>
+            <button class="btn btn-secondary" onclick="alert('Redirecting to booking...');" style="padding: 1.2rem 2.5rem; font-size: 1.1rem;">
+                Book Your First Session
+            </button>
+            <p style="margin-top: 1.5rem; font-size: 0.95rem; opacity: 0.9;">
+                Questions? Email us or find us on Instagram @handstandinlondon
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-social">
+                <a href="https://instagram.com" title="Instagram">📱</a>
+                <a href="https://facebook.com" title="Facebook">f</a>
+                <a href="https://youtube.com" title="YouTube">▶</a>
+            </div>
+            <div class="footer-links">
+                <a href="#benefits">Why Us</a>
+                <a href="#services">Services</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#team">Team</a>
+                <a href="#faq">FAQ</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Handstand in London. All rights reserved.</p>
+                <p>📍 Near Elephant &amp; Castle, South London</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Slideshow functionality
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function changeSlide(n) {
+            currentSlideIndex += n;
+            if (currentSlideIndex >= slides.length) {
+                currentSlideIndex = 0;
+            }
+            if (currentSlideIndex < 0) {
+                currentSlideIndex = slides.length - 1;
+            }
+            updateSlideshow();
+        }
+
+        function currentSlide(n) {
+            currentSlideIndex = n;
+            updateSlideshow();
+        }
+
+        function updateSlideshow() {
+            slides.forEach(slide => {
+                slide.style.display = 'none';
+            });
+            dots.forEach(dot => {
+                dot.style.backgroundColor = '#bbb';
+            });
+            slides[currentSlideIndex].style.display = 'block';
+            dots[currentSlideIndex].style.backgroundColor = 'var(--primary)';
+        }
+
+        // Auto-rotate slides every 8 seconds
+        setInterval(() => {
+            changeSlide(1);
+        }, 8000);
+
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                this.parentElement.classList.toggle('active');
+            });
+        });
+
+        // Smooth scroll for nav
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Add scroll animation for nav background
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
